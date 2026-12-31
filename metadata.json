@@ -1,0 +1,8 @@
+{
+  "name": "Winter Sale Flyer Maker",
+  "description": "Customize headline, discount offer, details & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
